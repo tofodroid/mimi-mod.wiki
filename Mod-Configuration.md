@@ -115,3 +115,18 @@ This parameter sets the full path on your system to an SF2 Soundfont file that s
 
 ## 3. Common Configuration
 
+### Instrumentalist Shop
+This parameter stores whether or not Instrumentalist Shops should generate in villages.
+
+- **Param:** enableInstrumentalistShop
+- **Type:** Boolean
+- **Valid Values:** true, false
+- **Default:** unset
+
+### Instrument Mobs
+This parameter stores a comma separated list of mobs that should be able to hold instruments.
+
+- **Param:** allowedInstrumentMobs
+- **Type:** Comma-Separated List
+- **Valid Values:** Any Minecraft Mob identifiers, separated by commas
+- **Default:** minecraft:zombie,minecraft:husk,minecraft:skeleton,minecraft:stray,minecraft:wither_skeleton

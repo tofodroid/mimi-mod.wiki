@@ -11,31 +11,37 @@ The global volume for MIMI music is controlled using the 'Jukebox/Noteblocks' vo
 MIMI supports a handful of different key binds for various actions. Key binds can all be changed from the Minecraft Controls --> Key Binds menu.
 
 **Stop All Notes**
+
 Pressing this key immediately stops all notes that are on. This is primarily meant to be used if a note gets stuck on for a long period of time. Note that this bind does not stop new notes from being turned on.
 
 Default: **End**
 
 **Device Config Screen**
+
 Pressing this key opens the MIDI Input Device Screen.
 
 Default: **Home**
 
 **Transmitter Screen**
+
 Pressing this key opens the Transmitter Screen if you have a Transmitter in your hands or on your hot-bar.
 
 Default: **,**
 
 **Instrument: Main Hand**
+
 Pressing this key opens the Instrument Screen for the instrument in your main hand, if there is one.
 
 Default: **J**
 
 **Instrument: Off Hand**
+
 Pressing this key opens the Instrument Screen for the instrument in your off hand, if there is one.
 
 Default: **K**
 
 **Instrument: Seated**
+
 Pressing this key opens the Instrument Screen for the instrument that you are seated at, if there is one.
 
 Default: **L**

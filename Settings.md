@@ -108,6 +108,10 @@ This parameter sets the sample rate for the MIMI MIDI synthesizer (essentially h
 ### Synth Soundfont
 This parameter sets the full path on your system to an SF2 Soundfont file that should be used by the MIMI MIDI synthesizer. If a Soundfont is set it will be loaded and used for any GM MIDI program IDs that it contains, while the built-in Soundfont will serve as a fallback.
 
+Soundsfonts must be in the SF2 format and work best when they are 1GB in size or smaller.
+
+**Important Note:** Due to the way that Minecraft reads config files, when typing out your file path if it contains backslashes (\) they must be doubled (\\) or replaced with forward slashes (/) in order for the path to be read correctly.
+
 - **Param:** soundfontPath
 - **Type:** SF2 File Path
 - **Valid Values:** Any File Path ending in ".sf2"

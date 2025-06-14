@@ -6,7 +6,7 @@ The Source Linker is an item that can be used to link Block Instruments, Receive
 
 ![image](https://github.com/user-attachments/assets/47b2be52-290b-4b3d-8aeb-66207014e1ca)
 
-## The Setting Synchronizer
+## The Settings Synchronizer
 
 The Settings Synchronizer is an item which lets you copy-paste settings between MIMI blocks of the same type. To use a Settings Synchronizer, craft one and then shift + right-click on a block to copy its settings to the Synchronizer. Then, right-click on any other blocks of the same type to paste the copied settings.
 

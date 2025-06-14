@@ -18,7 +18,7 @@ The Transmitter is used to transmit notes from a MIDI File to instruments in MIM
 
 ### Recipe
 
-<TODO: Recipe>
+![image](https://github.com/user-attachments/assets/d605f4d5-9f6d-43d0-81e8-d069b85cef52)
 
 ### Using
 
@@ -30,7 +30,9 @@ The Server Transmitter is a block form of the Transmitter that doesn't need to b
 
 ### Recipe
 
-<TODO: Recipe>
+![image](https://github.com/user-attachments/assets/eaa2a007-30d0-4008-b111-cd874ce7667d)
+
+_Note: you can use any Log and Plank variants in the above recipe_
 
 ### Using
 

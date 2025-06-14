@@ -21,11 +21,21 @@ The Receiver is a block that will receive notes that are transmitted around it a
 - **Enabled MIDI Channels:** Which MIDI channels this Receiver should respond to notes from.
 - **Trigger Mode:** Whether the listener should emit Redstone the entire time a note is held or just when a note starts.
 
-## 3. The Mechanical Maestro
+## 3. The Relay
+
+The Relay is a block that can be linked to a Transmitter (or another Relay) and then can rebroadcast any notes that are broadcast to it with a much greater range. Using the Relay's settings, notes can also be re-mapped to different channels. Settings can be copied from one Relay to another by placing two directly next to eachother in a crafting grid. The settings from the one on the left will be coped to the one on the right.
+
+### Settings
+
+- **Channel Map**: Which channels the Relay should recieve notes from and which channels it should broadcast those notes out to.
+- **Transmission Source**: The Transmitter or Relay this Relay is linked to. Link by setting to yourself from the Receiver Screen or right-clicking a player / block with the Receiver.
+- **Broadcast Range**: How far the Relay should transmit its notes. There are four supported levels: 16 Blocks (default), 32 Blocks, 48 Blocks, and 64 Blocks.
+
+## 4. The Mechanical Maestro
 
 The Mechanical Maestro is a block that, when powered by Redstone and given instruments, will play the instruments it is given when it receives notes from a nearby Transmitter linked to the instruments.
 
-## 4. The LED Cube
+## 5. The LED Cube
 
 The LED Cube is a block that can be set to one of 16 different colors and will glow when powered by Redstone. LED Cubes work well with Listeners and Receivers because they react quickly to Redstone. However, LED Cubes do not change the light level of the world around them and thus won't stop mobs from spawning.
 
@@ -35,7 +45,7 @@ LED Cube designs can be changed by placing 4 cubes with the same design in a squ
 
 You can also place two stacks of LED Cubes directly next to each other in a crafting grid to copy the design, color, and inverted settings from the stack on the left to the stack on the right. 
 
-## 5. The Effect Emitter
+## 6. The Effect Emitter
 
 The Effect Emitter can play a sound and/or display a particle effect when triggered by Redstone. Multiple settings can be changed for the sound and particle and you can preview the settings for the sound and particle using the play buttons next to each text box. You can place two Effect Emitters directly next to each other in a crafting grid to copy the settings from the stack on the left to the stack on the right. 
 
@@ -45,6 +55,6 @@ To set a sound, type its full resource name into the sound box. You can view ava
 
 To set a particle, type its full resource name into the particle box. You can view available particles using the _"/particle"_ command and viewing the autocomplete suggestions (there are a few that won't work). You can change the side, area, count, speed (which sometimes changes other things), and looping delay of the particle using the arrow buttons by each setting.
 
-## 6. The Conductor (WIP)
+## 7. The Conductor (WIP)
 
-The Conductor will transmit a configured note to any nearby linked Instruments and Receivers. As of version 4.0.0 the Conductor is undergoing a major rewrite and is not currently usable.
+The Conductor will transmit a configured note to any nearby linked Instruments and Receivers. As of version 4.2.0 the Conductor is undergoing a major rewrite and is not currently usable.

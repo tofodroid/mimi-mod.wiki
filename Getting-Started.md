@@ -6,11 +6,14 @@ MIMI has many different instruments that you can play either by holding them in 
 
 The first step to playing an instrument is to craft one, so here are the recipes for the Ocarina (handheld) and Marimba (block):
 
-<TODO: Recipes>
+![image](https://github.com/user-attachme_nts/assets/0c9fa292-c925-45fa-8f75-e6450695f14d)
+![image](https://github.com/user-attach_ments/assets/01e868aa-10e4-4d4f-bce6-8e24a8e01c8e)
+
+_Note: you can use any Log and Plank variants in the above recipes_
 
 ## 2. Play your Instrument
 
-The Instrument Screen allows you to manage the instrument's MIDI settings (covered later) and play notes using your Keyboard or by clicking on them. The keyboard layout can be toggled between the MIMI and Virtual Piano ('VPiano') layouts and the notes visible on-screen can be adjusted using the shift controls.
+The Instrument Screen allows you to manage the instrument's MIDI settings (covered later) and play notes using your Keyboard or by clicking on them. The keyboard layout can be toggled between the MIMI, LMMS, and Virtual Piano ('VPiano') layouts and the notes visible on-screen can be adjusted using the shift controls.
 
 ### Handheld
 
@@ -24,7 +27,7 @@ Place the instrument as a block in the world. Right click the instrument block t
 
 One of the best features of MIMI is the ability to easily play MIDI files from your PC. MIDI files are like a digital form of sheet music that computers can read (often used by Karaoke machines) and in MIMI you can use them to have your instruments play full songs. To play a MIDI file in MIMI you must first craft a Transmitter.
 
-<TODO: Recipe>
+![image](https://github.com/user-attachments/assets/d605f4d5-9f6d-43d0-81e8-d069b85cef52)
 
 ### Finding MIDI Files
 

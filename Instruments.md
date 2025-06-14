@@ -10,7 +10,7 @@ Select an instrument on your hot-bar with your main hand or place it in your off
 
 ### Mobs
 
-Certain mobs can also be given handheld instruments by right-clicking the mob with the instrument. Mobs holding instruments that are linked to a transmitter will play notes from the transmitter. The list of mobs that can use instruments can be configured, but by default includes:
+Certain mobs can also be given handheld instruments by right-clicking the mob with the instrument. Mobs holding instruments that are linked to a transmitter will play notes from the transmitter. The list of mobs that can use instruments can be configured via the config file, but by default includes:
 - Zombies (and variants)
 - Skeletons (and variants)
 - Allays
@@ -29,13 +29,14 @@ The Instrument Screen is the screen that you see upon right-clicking a handheld 
 
 ### Playing
 
-You can directly play the instrument that you have opened using the keyboard as shown on the piano keys on the screen, or by just clicking on the piano keys. If you hold down space while playing, notes will hold in the same way as holding the sustain pedal on a piano.
+You can directly play the instrument that you have opened using the keyboard as shown on the piano keys on the screen, or by just clicking on the piano keys. If you hold down space while playing, notes will hold in the same way as holding the sustain pedal on a piano. You can also use Backspace to toggle the sustain pedal on and off.
 
 ### Key Layouts
 
 MIMI currently supports two different keyboard layouts for playing notes which you can change with the button in the top-right corner.
 
 - **MIMI:** Keyboard keys are assigned only to currently visible piano keys and are not case-sensitive.
+- **LMMS:** Based on _LMMS_, keyboard keys are assigned only to currently visible piano keys and are not case-sensitive.
 - **VPiano:** Based on _virtualPiano.net_, assigns each keyboard key to a specific piano key meaning you can play keys that are **not** currently visible but cannot play very high or very low notes. Keyboard keys in this layout are case-sensitive.
 
 ### Shifting
@@ -73,7 +74,7 @@ Many instruments in can be tuned to have a sound that is slightly (or in some ca
 
 ### Tuning Table Recipe
 
-<TODO: Recipe>
+![image](https://github.com/user-attachments/assets/903a5f14-57bd-45c8-9543-907a1e9a8abd)
 
 ### Using the Tuning Table
 

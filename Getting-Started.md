@@ -6,8 +6,8 @@ MIMI has many different instruments that you can play either by holding them in 
 
 The first step to playing an instrument is to craft one, so here are the recipes for the Ocarina (handheld) and Marimba (block):
 
-![image](https://github.com/user-attachme_nts/assets/0c9fa292-c925-45fa-8f75-e6450695f14d)
-![image](https://github.com/user-attach_ments/assets/01e868aa-10e4-4d4f-bce6-8e24a8e01c8e)
+![image](https://github.com/user-attachments/assets/0c9fa292-c925-45fa-8f75-e6450695f14d)
+![image](https://github.com/user-attachments/assets/01e868aa-10e4-4d4f-bce6-8e24a8e01c8e)
 
 _Note: you can use any Log and Plank variants in the above recipes_
 
